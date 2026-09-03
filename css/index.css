@@ -8,6 +8,16 @@ section.featured-projects, section.skills-snapshot, section.welcome {
     width: 70%;
     margin: 20px auto;
 }
+
+section.welcome,
+section.skills-snapshot {
+    background: rgba(184, 211, 234, 0.18);
+    border: 1px solid rgba(43, 84, 51, 0.08);
+    border-radius: 18px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 18px rgba(43, 84, 51, 0.06);
+}
+
 /* Projects Section Styles */
 section.featured-projects {
     margin: 40px auto !important;
@@ -19,30 +29,36 @@ section.featured-projects {
 
 /* Project Card Styles */
 .featured-project {
-    background-color: #f9f9f9;
-    border: 1px solid #ddd;
-    border-radius: 8px;
+    background: linear-gradient(180deg, #FBFFFD 0%, #F0FAF2 100%);
+    border: 1px solid rgba(43, 84, 51, 0.12);
+    border-radius: 18px;
     padding: 20px;
     margin: 0;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    transition: box-shadow 0.3s ease;
+    box-shadow: 0 6px 18px rgba(43, 84, 51, 0.08);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 .featured-project:hover {
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 22px rgba(49, 227, 173, 0.12);
+    transform: translateY(-2px);
 }
 .featured-project h2 {
     font-size: 1.5em;
     font-weight: bold;
     margin: 0 0 15px 0;
-    color: #333;
+    color: var(--accent-color-bg);
 }
 .featured-project p {
-    color: #444;
+    color: #2D4B39;
     line-height: 1.6;
     margin: 0 0 15px 0;
 }
 .featured-project h3 {
     margin: 0;
+    color: var(--accent-color-bg);
+}
+.featured-project .tech-stack {
+    color: #2B5433;
+    font-weight: 600;
 }
 
 @media (max-width: 600px) {
