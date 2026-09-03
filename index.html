@@ -9,15 +9,28 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        window.addEventListener('scroll', function () {
+            document.body.classList.toggle('scrolled', window.scrollY > 40);
+
+            const shell = document.querySelector('.page-shell');
+            if (shell) {
+                const offset = Math.min(window.scrollY * 0.18, 80);
+                shell.style.transform = 'translateY(' + offset + 'px)';
+            }
+        });
+    </script>
 </head>
 <body>
     <header>
         <div class="container">
-            <img src="img/profile-picture.PNG" alt="Profile Photo" class="profile-photo">
-            <div class="profile-text">
+              <div class="profile-layout">
+                <img src="img/profile-picture.jpg" alt="Profile Photo" class="profile-photo">
+                <div class="profile-text">
                 <h1>Tricia Brewer</h1>
                 <p class="tagline">Computer Science Student at University of Dayton</p>
             </div>
+         </div>
         </div>
         <nav>
             <span><a href="index.html"><i class="fas fa-home"></i> Home</a></span> | 
@@ -26,54 +39,55 @@
         </nav>
     </header>
 
-    <main>
-        <section class="welcome">
-            <h2>Welcome to My Portfolio</h2>
-            <p>Hi, I am Tricia, Currently I'm a student at the University of Dayton.
-                I am passionate about data science and programming, and I enjoy creating innovative solutions to complex problems. 
-                This portfolio showcases my projects, skills, and experiences in the field of computer science. 
-                Feel free to explore and learn more about my work!</p>
-            </p>
-        </section>
+    <div class="page-shell">
+        <main>
+            <section class="welcome">
+                <h2>Welcome to My Portfolio</h2>
+                <p>Hi, I am Tricia, Currently I'm a student at the University of Dayton.
+                    I am passionate about data science and programming, and I enjoy creating innovative solutions to complex problems. 
+                    This portfolio showcases my projects, skills, and experiences in the field of computer science. 
+                    Feel free to explore and learn more about my work!</p>
+                </p>
+            </section>
 
-        <section class="featured-projects">
-            <h2>Featured Projects</h2>
-            <article class="featured-project">
-                <h3>Monthly mood tracker</h3>
-                <p>A simple application to track and analyze daily moods on a monthly basis.</p>
-                <p class="tech-stack"><strong>Tech:</strong> Google sheets, JavaScript</p>
-            </article>
-            <article class="featured-project">
-                <h3>High</h3>
-                <p>[Brief description of your project and its impact]</p>
-                <p class="tech-stack"><strong>Tech:</strong> [Technologies used]</p>
-            </article>
-            <article class="featured-project">
-                <h3>[Project Title 3]</h3>
-                <p>[Brief description of your project and its impact]</p>
-                <p class="tech-stack"><strong>Tech:</strong> [Technologies used]</p>
-            </article>
-            <article class="featured-project">
-                <h3>More Projects</h3>
-                <p>Learn more about my other projects and contributions.</p>
-                <a href="pages/projects.html" class="btn"><button>View All Projects</button></a>
-            </article>
-            
-        </section>
+            <section class="featured-projects">
+                <h2>Featured Projects</h2>
+                <article class="featured-project">
+                    <h3>Monthly mood tracker</h3>
+                    <p>A simple application to track and analyze daily moods on a monthly basis.</p>
+                    <p class="tech-stack"><strong>Tech:</strong> Google sheets, JavaScript</p>
+                </article>
+                <article class="featured-project">
+                    <h3>High</h3>
+                    <p>[Brief description of your project and its impact]</p>
+                    <p class="tech-stack"><strong>Tech:</strong> [Technologies used]</p>
+                </article>
+                <article class="featured-project">
+                    <h3>[Project Title 3]</h3>
+                    <p>[Brief description of your project and its impact]</p>
+                    <p class="tech-stack"><strong>Tech:</strong> [Technologies used]</p>
+                </article>
+                <article class="featured-project">
+                    <h3>More Projects</h3>
+                    <p>Learn more about my other projects and contributions.</p>
+                    <a href="pages/projects.html" class="btn"><button>View All Projects</button></a>
+                </article>
+                
+            </section>
 
-        <section class="skills-snapshot">
-            <h2>Technical Skills</h2>
-            <p>[A brief paragraph about your area of expertise within the technology field]</p>
-            <div class="skills-list">
-                <span class="skill-item"><i class="fa-brands fa-python"></i> Python</span>
-                <span class="skill-item"><i class="fa-brands fa-js"></i> Javascript</span>
-                <span class="skill-item"><i class="fa-brands fa-java"></i> Java</span>
-                <span class="skill-item"><i class="fa-solid fa-c"></i> C++ </span>
-                <span class="skill-item"><i class="fa-brands fa-aws"></i> R </span>
-            </div>
-            <p><a href="pages/about.html#skills-tech"><button>Learn more about my technical background</button></a></p>
-        </section>
-    </main>
+            <section class="skills-snapshot">
+                <h2>Technical Skills</h2>
+                <p>[A brief paragraph about your area of expertise within the technology field]</p>
+                <div class="skills-list">
+                    <span class="skill-item"><i class="fa-brands fa-python"></i> Python</span>
+                    <span class="skill-item"><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span class="skill-item"><i class="fa-brands fa-java"></i> Java</span>
+                    <span class="skill-item"><i class="fa-solid fa-chart-line"></i> R</span>
+                </div>
+                <p><a href="pages/about.html#skills-tech"><button>Learn more about my technical background</button></a></p>
+            </section>
+        </main>
+    </div>
 
     <footer>
         <div class="contact">
@@ -91,6 +105,6 @@
 </html>
 <!-- 
 git add .
-git commit -m "Update footer info"
+git commit -m "header changes"
 git pull origin main
 -->
