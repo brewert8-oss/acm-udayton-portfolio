@@ -211,7 +211,9 @@ header span a:hover::after, header span a:hover::before {
         text-align: center;
     }
     .profile img {
-        width: 100px;
-        height: 100px;
+    width: 150px;
+    height: 150px;
+    border-radius: 42% 58% 60% 40% / 38% 40% 60% 62%;
+    object-fit: cover;
     }
 }
